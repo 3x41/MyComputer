@@ -1,1 +1,125 @@
-Holding Page
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Under Construction</title>
+    <!-- Load Tailwind CSS for clean, responsive utility styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter Google Font for crisp, contemporary typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Tailwind Configuration & Embedded Styles -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e2e',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth transitions and subtle background grid pattern */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #0f172a;
+                background-image: radial-gradient(#1e293b 1px, transparent 1px);
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between text-slate-800 dark:text-slate-100 antialiased selection:bg-indigo-500 selection:text-white transition-colors duration-300">
+
+    <!-- Top Subtle Status Bar / Brand Header -->
+    <header class="w-full max-w-5xl mx-auto px-6 pt-8 flex justify-between items-center">
+        <div class="flex items-center space-x-2.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-indigo-600 dark:bg-indigo-400 animate-pulse"></span>
+            <span class="text-sm font-semibold tracking-wider uppercase text-slate-500 dark:text-slate-400">
+                Studio / Launch
+            </span>
+        </div>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 border border-indigo-100 dark:bg-indigo-950/60 dark:text-indigo-300 dark:border-indigo-800/60">
+            Coming Soon
+        </span>
+    </header>
+
+    <!-- Main Centered Content Area -->
+    <main class="flex-grow flex items-center justify-center px-6 py-12">
+        <div class="w-full max-w-xl mx-auto text-center">
+            
+            <!-- Minimalist Geometric Graphic / Icon -->
+            <div class="mb-8 inline-flex items-center justify-center p-5 rounded-3xl bg-white dark:bg-slate-850 shadow-xl shadow-slate-200/60 dark:shadow-black/30 border border-slate-100 dark:border-slate-800 animate-float">
+                <svg class="w-14 h-14 text-indigo-600 dark:text-indigo-400" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <!-- Outer subtle geometric ring -->
+                    <circle cx="32" cy="32" r="26" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6" class="opacity-40" />
+                    <!-- Architectural isometric cube / building blocks -->
+                    <path d="M32 14L48 23V41L32 50L16 41V23L32 14Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M32 32L48 23" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M32 32V50" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M32 32L16 23" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <!-- Accent dot -->
+                    <circle cx="32" cy="14" r="3" fill="currentColor" />
+                </svg>
+            </div>
+
+            <!-- Clear Headline -->
+            <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white mb-4">
+                Website Under Construction
+            </h1>
+
+            <!-- Friendly Subtext -->
+            <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-md mx-auto">
+                We’re working hard behind the scenes to build something new and will be launching soon. Please check back shortly.
+            </p>
+
+        </div>
+    </main>
+
+    <!-- Clean Footer with Simple Copyright -->
+    <footer class="w-full max-w-5xl mx-auto px-6 pb-8 pt-4 flex items-center justify-center border-t border-slate-200/60 dark:border-slate-800/60">
+        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+            &copy; <span id="current-year"></span> All rights reserved.
+        </p>
+    </footer>
+
+    <!-- Minimal Vanilla JavaScript for Dynamic Year -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set current copyright year automatically
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) {
+                yearEl.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+</body>
+</html>
